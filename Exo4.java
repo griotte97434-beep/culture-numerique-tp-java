@@ -58,14 +58,14 @@ public class Exo4 {
         System.out.println();
     }
 
-    public static int[][] proc4(int tabl[][]) {
-        //ajout d'un intervalle  
-        int nb1 = tabl.length + 1;
 
+    public static int[][] proc4(int tabl[][]) {
+        //ajout d'un intervalle
+        int nb1 = tabl.length + 1;
         int[][] tabTemp = new int[nb1][2];
+
         System.out.println("Vous avez choisi d'ajouter un intervalle");
-        for (int i = 0; i < nb1 - 1; i++)
-        {
+        for (int i = 0; i < nb1 - 1; i++) {
             tabTemp[i] = tabl[i];
         }
         System.out.println("Quel est le nouvel intervalle ?");
