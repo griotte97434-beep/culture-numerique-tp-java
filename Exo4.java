@@ -25,8 +25,7 @@ public class Exo4 {
         return rep;
     }
 
-    public static void proc1(int tabl[][], int ind) {
-        //saisie d'un intervalle
+    public static void proc1(int tabl[][], int ind) {//saisie d'un intervalle
         Scanner sc;
         sc = new Scanner(System.in);
         tabl[ind][0] = sc.nextInt();
@@ -39,8 +38,7 @@ public class Exo4 {
         }
     }
 
-    public static void proc2(int tabl[][]) {
-        //remplissage du tableau        
+    public static void proc2(int tabl[][]) {//remplissage du tableau        
         int i;
         for (i = 1; i <= tabl.length; i++) {
             System.out.println("Quel est le " + i + "eme intervalle ?");
@@ -48,8 +46,7 @@ public class Exo4 {
         }
     }
 
-    public static void proc3(int tabl[][]) {
-        //affichage du tableau
+    public static void proc3(int tabl[][]) {//affichage du tableau
         int i;
         System.out.println("Voici les intervalles :");
         for (i = 0; i < tabl.length; i++) {
